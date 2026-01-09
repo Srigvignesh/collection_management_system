@@ -213,3 +213,4 @@ The mobile app (Flutter/React Native) should use the same backend APIs. The back
 ## License
 
 This project is provided as-is for development purposes.
+# collection_management_system
